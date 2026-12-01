@@ -1,4 +1,4 @@
-[https://uos-milab.gihub.io/](https://uos-milab.github.io/)
+[https://uos-milab.github.io/](https://uos-milab.github.io/)
 
 # MILab Website
 
@@ -10,7 +10,8 @@
 
 ## 페이지 구성
 
-- `index.html`: Home
+- `index.html`: Home (`/`)
+- `home.html`: Home으로 이동하는 별칭
 - `members.html`: Members
 - `research.html`: Research
 - `publications.html`: Publications
@@ -19,8 +20,7 @@
 
 ## 로컬에서 확인
 
-`index.html`을 브라우저로 직접 열어도 됩니다. 로컬 서버로 확인하려면 프로젝트
-폴더에서 아래 명령 중 하나를 실행하세요.
+로컬에서 페이지와 메뉴 링크를 확인하려면 프로젝트 폴더에서 아래 명령을 실행하세요.
 
 ```bash
 python3 -m http.server 8000
@@ -41,7 +41,7 @@ python3 -m http.server 8000
 
 이 폴더의 파일을 저장소 최상위에 올리고 저장소의 Pages 설정에서 배포 소스를
 선택합니다. 빌드 과정이 없는 정적 사이트이므로 루트의 `index.html`이 바로
-서비스됩니다.
+서비스됩니다. 사이트맵은 `/sitemap.xml`에서 확인할 수 있습니다.
 
 ## 배포 전 확인할 항목
 
